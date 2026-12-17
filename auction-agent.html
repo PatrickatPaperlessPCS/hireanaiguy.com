@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vehicle auction agent | Patrick Campbell</title>
+<meta name="description" content="An agent that reads a car dealer's written buying policy, matches auction vehicles to it, and works a browser from a PC at the dealership, plus the simulated auction built to test it.">
+<meta property="og:title" content="Vehicle auction agent | Patrick Campbell">
+<meta property="og:description" content="An agent that reads a car dealer's written buying policy, matches auction vehicles to it, and works a browser from a PC at the dealership, plus the simulated auction built to test it.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="pc.svg">
+<link rel="preload" href="mona.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="portfolio.js"></script>
+</head>
+<body id="top" class="casepage">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v5h18v-5"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h8.5v8.5H2zm11.5 0H22v8.5h-8.5zM2 13.5h8.5V22H2zm11.5 0H22V22h-8.5z"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+<symbol id="plane" viewBox="0 0 40 40"><path stroke="none" fill="currentColor" d="M20 0c1.6 0 2.7 3.7 2.7 6v8.4L39 24v3.5l-16.3-5.1-.7 11.3 5.1 3.5V40L20 38l-7.1 2v-2.8l5.1-3.5-.7-11.3L1 27.5V24l16.3-9.6V6C17.3 3.7 18.4 0 20 0Z"/></symbol>
+<symbol id="pixels" viewBox="0 0 20 20"><path fill="currentColor" stroke="none" d="M8 0h4v4H8zM4 4h12v4H4zM0 8h20v4H0zm4 4h12v4H4zm4 4h4v4H8z"/><path stroke="none" fill="var(--paper)" d="M8 8h4v4H8z"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+</defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="wrap bar">
+<a class="brand" href="index.html" aria-label="Patrick Campbell, home"><img src="pc.svg" alt=""><i></i></a>
+<nav id="nav" aria-label="Main"><a href="index.html#role">Qualifications</a><a href="index.html#work">Work</a><a href="how-i-build.html">How I build</a><a href="index.html#experience">Experience</a><a href="index.html#about">About</a></nav>
+<a class="pill dark" href="#contact">Get in touch <svg><use href="#ne"/></svg></a>
+<button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button>
+</div>
+</header>
+<main id="main">
+<article class="wrap case">
+<div class="casehead">
+<div class="eyebrow"><a href="index.html#work">Work</a><span aria-hidden="true">/</span>Edge agent</div>
+<h1>Vehicle auction agent</h1>
+<p class="dek">A car dealer writes down what they want to buy, in plain English. The agent reads the auction’s inventory and finds the vehicles that fit, with a bid calculator designed around that dealer’s own rules.</p>
+<span class="visual" style="--fg:#69201f;--bg:#f5d0cd"><svg class="cover" viewBox="0 0 640 342" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="dot13" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".8" fill="#69201f" opacity=".26"/></pattern></defs><rect width="640" height="342" fill="#f5d0cd"/><rect width="640" height="342" fill="url(#dot13)"/><g stroke="#69201f" color="#69201f" fill="none"><path d="M0 8h640" opacity=".2"/><path d="M0 23h640" opacity=".2"/><path d="M0 38h640" opacity=".2"/><path d="M0 53h640" opacity=".2"/><path d="M0 68h640" opacity=".2"/><path d="M0 83h640" opacity=".2"/><path d="M0 98h640" opacity=".2"/><path d="M0 113h640" opacity=".2"/><path d="M0 128h640" opacity=".2"/><path d="M0 143h640" opacity=".2"/><path d="M0 158h640" opacity=".2"/><path d="M0 173h640" opacity=".2"/><path d="M0 188h640" opacity=".2"/><path d="M0 203h640" opacity=".2"/><path d="M0 218h640" opacity=".2"/><path d="M0 233h640" opacity=".2"/><path d="M0 248h640" opacity=".2"/><path d="M0 263h640" opacity=".2"/><path d="M0 278h640" opacity=".2"/><path d="M0 293h640" opacity=".2"/><path d="M0 308h640" opacity=".2"/><path d="M0 323h640" opacity=".2"/><path d="M0 338h640" opacity=".2"/><path stroke-width="4.5" d="M70 92h38v22h38v22h38v22h38v22h38v22h38v-20h38v-20h38v-20h38v-20h38v-20h38"/><path stroke="#c8430d" stroke-width="3" stroke-dasharray="9 7" d="M70 78h500"/><circle cx="298" cy="202" r="7" fill="#f5d0cd" stroke-width="3"/><circle cx="336" cy="182" r="7" fill="#f5d0cd" stroke-width="3"/><circle cx="374" cy="162" r="7" fill="#f5d0cd" stroke-width="3"/><circle cx="412" cy="142" r="7" fill="#f5d0cd" stroke-width="3"/><circle cx="450" cy="122" r="7" fill="#f5d0cd" stroke-width="3"/><circle cx="488" cy="102" r="7" fill="#f5d0cd" stroke-width="3"/><path d="m516 60 22 18-22 18" stroke="#c8430d" stroke-width="4"/></g></svg></span>
+</div>
+<dl class="casemeta"><div><dt>When</dt><dd>August to September 2025</dd></div><div><dt>My role</dt><dd>CEO &amp; Lead Engineer</dd></div><div><dt>Built with</dt><dd>Ruby on Rails, Python, Gemini 2.5 Flash, browser automation, JWT</dd></div><div><dt>Size</dt><dd>151 commits across the server, the Windows client, and the simulator, in four weeks</dd></div></dl>
+<div class="casebody">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page<small>2 min read</small></summary><ol><li><a href="#what-it-does">What it does</a></li><li><a href="#how-it-s-built">How it’s built</a></li><li><a href="#a-simulated-auction">A simulated auction</a></li></ol></details></nav>
+<div class="prose">
+<h2 id="what-it-does">What it does</h2>
+<p>Dealers buy much of their used inventory at wholesale auctions, where thousands of vehicles go by and each one is on the block briefly. This agent does the looking.</p>
+<ul><li><strong>Write a policy.</strong> The dealer describes what they want in plain English, such as makes, years, and mileage, along with how much of market price they’ll pay.</li><li><strong>Scan the auction.</strong> The agent collects the vehicles for sale through a browser on a PC at the dealership.</li><li><strong>Match.</strong> Each vehicle is compared with the store’s policies. Matches come back as a list of lots with the research behind each one.</li><li><strong>Set the limit.</strong> I designed a bid calculator that works from market price, the dealer’s percentage, buyer fees, transport, and a safety margin.</li><li><strong>Stay in control.</strong> The policy has a cap per vehicle, a daily spending limit, and a price above which a person must approve.</li><li><strong>Work as a group.</strong> Dealer groups own several stores. The server is designed to keep sister stores from bidding against each other for the same car.</li></ul>
+<p>In one test it evaluated 748 vehicles and returned 234 matches.</p>
+<h2 id="how-it-s-built">How it’s built</h2>
+<ol class="pipe"><li><b>Policy</b><span>The dealer writes what they want to buy</span></li><li><b>Match</b><span>A model compares each vehicle with the policies and proposes matches</span></li><li><b>Decide</b><span>Code works out the maximum bid and checks every limit</span></li><li><b>Command</b><span>The server issues at most one instruction at a time</span></li><li><b>Act</b><span>A program on the dealer’s PC performs it in a browser</span></li></ol>
+<p>The model reads language. Arithmetic decides money. Price caps, fees, and a safety margin are plain code:</p>
+<figure class="code"><figcaption>app/services/policy_evaluator.rb</figcaption><pre tabindex="0"><code># Calculate base cap from market price and rule
+base_cap = (@market_price_cents * rule['cap_percent_of_market'] / 100.0).to_i
+# Subtract fees and transport
+total_cap = base_cap - fees_and_transport - risk_buffer
+# Apply guardrails
+[total_cap, policy.per_lot_cap_cents].min</code></pre></figure>
+<h3 id="all-the-rules-live-on-the-server">All the rules live on the server</h3>
+<p>The PC at the dealership carries out instructions and makes no decisions. It accepts a fixed list of commands, such as navigate, click, type, and read, and rejects anything else. That means a rule can be improved for every dealer at once, with no visit to a store. Each PC is paired with a one-time code that’s easy to read aloud, and any machine can be disconnected without affecting the others.</p>
+<h3 id="a-record-of-every-decision">A record of every decision</h3>
+<p>Observations, decisions, and commands are stored separately. An activity log shows each bidding decision with the reason behind it.</p>
+<h2 id="a-simulated-auction">A simulated auction</h2>
+<p>I built an auction site for the agent to practice on. Each car has a hidden reserve price based on book value and condition, and the same car always gets the same one. The auctioneer starts high, drops until someone bids, then climbs in $500 steps. It even includes retracted bids and cars that don’t sell.</p>
+<p>That gives the agent a realistic world where each car’s reserve price is known, at no cost and no risk to a dealer.</p>
+<h3 id="tuning-the-model-call">Tuning the model call</h3>
+<p>Matching hundreds of vehicles in one request means balancing speed against how much a model can return, including the reasoning it doesn’t show. I measured token use across batch sizes and settled on 150 vehicles per call, which leaves room for the model to think through every car.</p>
+</div>
+</div>
+<div class="nextcase"><a href="index.html#work">All projects</a><a class="pill dark" href="personalizer.html">Next: Personalizer <span aria-hidden="true">→</span></a></div>
+</article>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Get in touch<span>.</span></h2>
+<div class="contactlinks">
+<a id="email" href="mailto:patrick@sallysells.ai">patrick@sallysells.ai</a>
+<button id="copyEmail" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy"/></svg></button><span role="status" id="copyStatus"></span>
+<a href="https://www.linkedin.com/in/patrickscampbell/" target="_blank" rel="noopener">LinkedIn <svg><use href="#ne"/></svg></a>
+</div>
+<div class="bottom"><span>© 2026 Patrick Campbell</span><a href="#top">Back to top ↑</a></div>
+</div></footer>
+</body>
+</html>

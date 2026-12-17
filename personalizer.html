@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website personalizer | Patrick Campbell</title>
+<meta name="description" content="A one-line script that rewrites a web page for each visitor, with owner controls for every element and a check that only real page text is ever replaced.">
+<meta property="og:title" content="Website personalizer | Patrick Campbell">
+<meta property="og:description" content="A one-line script that rewrites a web page for each visitor, with owner controls for every element and a check that only real page text is ever replaced.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="pc.svg">
+<link rel="preload" href="mona.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="portfolio.js"></script>
+</head>
+<body id="top" class="casepage">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v5h18v-5"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h8.5v8.5H2zm11.5 0H22v8.5h-8.5zM2 13.5h8.5V22H2zm11.5 0H22V22h-8.5z"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+<symbol id="plane" viewBox="0 0 40 40"><path stroke="none" fill="currentColor" d="M20 0c1.6 0 2.7 3.7 2.7 6v8.4L39 24v3.5l-16.3-5.1-.7 11.3 5.1 3.5V40L20 38l-7.1 2v-2.8l5.1-3.5-.7-11.3L1 27.5V24l16.3-9.6V6C17.3 3.7 18.4 0 20 0Z"/></symbol>
+<symbol id="pixels" viewBox="0 0 20 20"><path fill="currentColor" stroke="none" d="M8 0h4v4H8zM4 4h12v4H4zM0 8h20v4H0zm4 4h12v4H4zm4 4h4v4H8z"/><path stroke="none" fill="var(--paper)" d="M8 8h4v4H8z"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+</defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="wrap bar">
+<a class="brand" href="index.html" aria-label="Patrick Campbell, home"><img src="pc.svg" alt=""><i></i></a>
+<nav id="nav" aria-label="Main"><a href="index.html#role">Qualifications</a><a href="index.html#work">Work</a><a href="how-i-build.html">How I build</a><a href="index.html#experience">Experience</a><a href="index.html#about">About</a></nav>
+<a class="pill dark" href="#contact">Get in touch <svg><use href="#ne"/></svg></a>
+<button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button>
+</div>
+</header>
+<main id="main">
+<article class="wrap case">
+<div class="casehead">
+<div class="eyebrow"><a href="index.html#work">Work</a><span aria-hidden="true">/</span>Retrieval and rewriting</div>
+<h1>Website personalizer</h1>
+<p class="dek">A site owner adds one script tag. A visitor says who they are, and the page’s copy is rewritten for them in place.</p>
+<span class="visual" style="--fg:#12465c;--bg:#d6ecf6"><svg class="cover" viewBox="0 0 640 342" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="dot14" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".8" fill="#12465c" opacity=".26"/></pattern></defs><rect width="640" height="342" fill="#d6ecf6"/><rect width="640" height="342" fill="url(#dot14)"/><g stroke="#12465c" color="#12465c" fill="none"><rect x="155" y="58" width="300" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.85"/><rect x="155" y="81" width="250" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.16"/><rect x="172" y="76" width="228" height="21" rx="10.5" fill="#1c86b4" stroke="#d6ecf6" stroke-width="3"/><rect x="155" y="104" width="320" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.85"/><rect x="155" y="127" width="190" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.85"/><rect x="155" y="150" width="290" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.16"/><rect x="172" y="145" width="268" height="21" rx="10.5" fill="#1c86b4" stroke="#d6ecf6" stroke-width="3"/><rect x="155" y="173" width="330" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.16"/><rect x="172" y="168" width="308" height="21" rx="10.5" fill="#1c86b4" stroke="#d6ecf6" stroke-width="3"/><rect x="155" y="196" width="230" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.85"/><rect x="155" y="219" width="310" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.85"/><rect x="155" y="242" width="270" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.16"/><rect x="172" y="237" width="248" height="21" rx="10.5" fill="#1c86b4" stroke="#d6ecf6" stroke-width="3"/><rect x="155" y="265" width="210" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.85"/><rect x="155" y="288" width="300" height="11" rx="5.5" fill="currentColor" stroke="none" opacity="0.85"/></g></svg></span>
+</div>
+<dl class="casemeta"><div><dt>When</dt><dd>June to August 2025</dd></div><div><dt>My role</dt><dd>CEO &amp; Lead Engineer</dd></div><div><dt>Built with</dt><dd>Ruby on Rails, JavaScript, Gemini 2.5 Flash-Lite, pgvector, headless Chrome</dd></div><div><dt>Size</dt><dd>206 commits in six weeks</dd></div></dl>
+<div class="casebody">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page<small>2 min read</small></summary><ol><li><a href="#what-it-does">What it does</a></li><li><a href="#how-it-s-built">How it’s built</a></li></ol></details></nav>
+<div class="prose">
+<h2 id="what-it-does">What it does</h2>
+<p>Most websites say the same thing to everyone. This one asks who you are, then speaks to you.</p>
+<p><strong>For the visitor,</strong> a small prompt offers a few descriptions to choose from, or a box to write their own. The headlines, paragraphs, and buttons on the page change to fit, without leaving the page.</p>
+<p><strong>For the site owner,</strong> setup takes one script tag:</p>
+<ul><li>The service crawls the site and lists its pages. The owner picks which ones to personalize.</li><li>It finds the headlines, buttons, and paragraphs on each page. The owner marks each one as always rewrite, let the AI decide, or never touch.</li><li>They define the visitor types they care about, or let visitors describe themselves.</li><li>They see clicks on each button by visitor type, measured against the original page.</li></ul>
+<h2 id="how-it-s-built">How it’s built</h2>
+<ol class="pipe"><li><b>Crawl</b><span>A headless browser loads each page and scrolls so lazy content appears</span></li><li><b>Label</b><span>A model picks out the headlines, buttons, and paragraphs</span></li><li><b>Choose</b><span>The owner sets the rule for each element</span></li><li><b>Rewrite</b><span>One model call per visitor type, with the result cached</span></li><li><b>Swap</b><span>The script replaces exact text and watches for content that loads late</span></li><li><b>Measure</b><span>Clicks are counted against a baseline</span></li></ol>
+<h3 id="only-real-text-can-change">Only real text can change</h3>
+<p>The model receives a numbered list of elements, and every replacement it returns is checked against the stored page. If the original isn’t an exact match, the change is dropped. Every rewrite lands on text that is really on the page:</p>
+<figure class="code"><figcaption>app/services/simple_personalization_service.rb</figcaption><pre tabindex="0"><code># Verify the original text exists in our content elements
+if original_texts.include?(original_text)</code></pre></figure>
+<p>When a model has to point at something, give it a list to choose from, then check the choice. I use that pattern well beyond this project.</p>
+<h3 id="copy-that-fits-the-design">Copy that fits the design</h3>
+<p>Rewrites are held close to the length of the original, so layouts stay intact. The script also leaves its own prompt out of the page it analyzes.</p>
+<h3 id="a-fair-comparison">A fair comparison</h3>
+<p>Every click belongs to exactly one visitor type, one custom description, or the unpersonalized baseline, and the database model enforces it. The owner can always compare a personalized page with the original.</p>
+</div>
+</div>
+<div class="nextcase"><a href="index.html#work">All projects</a><a class="pill dark" href="more.html">Next: More projects <span aria-hidden="true">→</span></a></div>
+</article>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Get in touch<span>.</span></h2>
+<div class="contactlinks">
+<a id="email" href="mailto:patrick@sallysells.ai">patrick@sallysells.ai</a>
+<button id="copyEmail" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy"/></svg></button><span role="status" id="copyStatus"></span>
+<a href="https://www.linkedin.com/in/patrickscampbell/" target="_blank" rel="noopener">LinkedIn <svg><use href="#ne"/></svg></a>
+</div>
+<div class="bottom"><span>© 2026 Patrick Campbell</span><a href="#top">Back to top ↑</a></div>
+</div></footer>
+</body>
+</html>

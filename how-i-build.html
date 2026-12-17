@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I build with coding agents | Patrick Campbell</title>
+<meta name="description" content="How Patrick Campbell directs Cursor, Claude Code, and Codex, from specs and written rules to independent review and checks against live systems.">
+<meta property="og:title" content="How I build with coding agents | Patrick Campbell">
+<meta property="og:description" content="How Patrick Campbell directs Cursor, Claude Code, and Codex, from specs and written rules to independent review and checks against live systems.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="pc.svg">
+<link rel="preload" href="mona.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="portfolio.js"></script>
+</head>
+<body id="top" class="casepage">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v5h18v-5"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h8.5v8.5H2zm11.5 0H22v8.5h-8.5zM2 13.5h8.5V22H2zm11.5 0H22V22h-8.5z"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+<symbol id="plane" viewBox="0 0 40 40"><path stroke="none" fill="currentColor" d="M20 0c1.6 0 2.7 3.7 2.7 6v8.4L39 24v3.5l-16.3-5.1-.7 11.3 5.1 3.5V40L20 38l-7.1 2v-2.8l5.1-3.5-.7-11.3L1 27.5V24l16.3-9.6V6C17.3 3.7 18.4 0 20 0Z"/></symbol>
+<symbol id="pixels" viewBox="0 0 20 20"><path fill="currentColor" stroke="none" d="M8 0h4v4H8zM4 4h12v4H4zM0 8h20v4H0zm4 4h12v4H4zm4 4h4v4H8z"/><path stroke="none" fill="var(--paper)" d="M8 8h4v4H8z"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+</defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="wrap bar">
+<a class="brand" href="index.html" aria-label="Patrick Campbell, home"><img src="pc.svg" alt=""><i></i></a>
+<nav id="nav" aria-label="Main"><a href="index.html#role">Qualifications</a><a href="index.html#work">Work</a><a href="how-i-build.html">How I build</a><a href="index.html#experience">Experience</a><a href="index.html#about">About</a></nav>
+<a class="pill dark" href="#contact">Get in touch <svg><use href="#ne"/></svg></a>
+<button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button>
+</div>
+</header>
+<main id="main">
+<article class="wrap case">
+<div class="casehead">
+<div class="eyebrow"><a href="index.html#work">Work</a><span aria-hidden="true">/</span>Practice</div>
+<h1>How I build with coding agents</h1>
+<p class="dek">I design the systems and use the latest AI coding products extensively, including Cursor, Claude Code, and Codex. I decide what gets built, set the rules, and prove that it works.</p>
+<span class="visual" style="--fg:#1c2433;--bg:#e4e6ea"><svg class="cover" viewBox="0 0 640 342" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="dot11" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".8" fill="#1c2433" opacity=".26"/></pattern></defs><rect width="640" height="342" fill="#e4e6ea"/><rect width="640" height="342" fill="url(#dot11)"/><g stroke="#1c2433" color="#1c2433" fill="none"><path stroke-width="4" d="M320 342V0"/><path stroke-width="2" d="M320 318c0-24 -70-10 -70-34v-18c0-24 70-10 70-34" opacity=".62"/><circle cx="250" cy="275" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 232h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 296c0-24 117-10 117-34v-18c0-24 -117-10 -117-34" opacity=".62"/><circle cx="437" cy="253" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 210h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 274c0-24 -164-10 -164-34v-18c0-24 164-10 164-34" opacity=".62"/><circle cx="156" cy="231" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 188h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 252c0-24 81-10 81-34v-18c0-24 -81-10 -81-34" opacity=".62"/><circle cx="401" cy="209" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 166h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 230c0-24 -128-10 -128-34v-18c0-24 128-10 128-34" opacity=".62"/><circle cx="192" cy="187" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 144h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 208c0-24 175-10 175-34v-18c0-24 -175-10 -175-34" opacity=".62"/><circle cx="495" cy="165" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 122h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 186c0-24 -92-10 -92-34v-18c0-24 92-10 92-34" opacity=".62"/><circle cx="228" cy="143" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 100h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 164c0-24 139-10 139-34v-18c0-24 -139-10 -139-34" opacity=".62"/><circle cx="459" cy="121" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 78h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 142c0-24 -186-10 -186-34v-18c0-24 186-10 186-34" opacity=".62"/><circle cx="134" cy="99" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 56h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 120c0-24 103-10 103-34v-18c0-24 -103-10 -103-34" opacity=".62"/><circle cx="423" cy="77" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 34h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 98c0-24 -150-10 -150-34v-18c0-24 150-10 150-34" opacity=".62"/><circle cx="170" cy="55" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 12h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 76c0-24 197-10 197-34v-18c0-24 -197-10 -197-34" opacity=".62"/><circle cx="517" cy="33" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 -10h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 54c0-24 -114-10 -114-34v-18c0-24 114-10 114-34" opacity=".62"/><circle cx="206" cy="11" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 -32h14" stroke="#204cff" stroke-width="5"/><path stroke-width="2" d="M320 32c0-24 161-10 161-34v-18c0-24 -161-10 -161-34" opacity=".62"/><circle cx="481" cy="-11" r="6.5" fill="#e4e6ea" stroke-width="2.4"/><path d="m313 -54h14" stroke="#204cff" stroke-width="5"/></g></svg></span>
+</div>
+<dl class="casemeta"><div><dt>Status</dt><dd>How I work today, with examples from the projects on this site</dd></div></dl>
+<div class="casebody">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page<small>3 min read</small></summary><ol><li><a href="#how-i-divide-the-work">How I divide the work</a></li><li><a href="#a-feature-from-idea-to-production">A feature, from idea to production</a></li><li><a href="#rules-that-teach-every-agent">Rules that teach every agent</a></li><li><a href="#an-error-is-not-an-answer">An error is not an answer</a></li><li><a href="#how-i-verify-the-work">How I verify the work</a></li><li><a href="#letting-agents-find-the-work">Letting agents find the work</a></li><li><a href="#letting-customers-build">Letting customers build</a></li></ol></details></nav>
+<div class="prose">
+<h2 id="how-i-divide-the-work">How I divide the work</h2>
+<p>I decide what the product should do, how the data is shaped, where the permissions sit, and what has to be true before something ships. I use coding agents all the way through the implementation. Then I review the result, test it against the real system, and answer for it in production.</p>
+<p>This lets one person build and run products that would normally take a team. It works because the time I save on typing goes into design, review, and time with the people who use the software.</p>
+<h2 id="a-feature-from-idea-to-production">A feature, from idea to production</h2>
+<ol class="pipe"><li><b>Spec</b><span>What it does, what it must never do, and how I’ll know it works</span></li><li><b>Plan</b><span>Tasks in order, with points where the agent must stop and ask</span></li><li><b>Build</b><span>An agent works in its own branch or folder</span></li><li><b>Review</b><span>A different agent reads the change without having written it</span></li><li><b>Prove</b><span>Run it against the live service, with real data</span></li><li><b>Record</b><span>Turn what we learned into a written rule and a test</span></li></ol>
+<p>The <a href="sallysells.html">SallySells</a> repository holds 169 specs and 174 plans. The stop points earn their place. One plan called for removing a database table, and told the agent to confirm first that nothing used it. The agent found a reader, and the table stayed.</p>
+<p>On <a href="planifi.html">PlaniFi</a>, every topic gets its own worktree, so several agents can work at once without touching each other’s code.</p>
+<h2 id="rules-that-teach-every-agent">Rules that teach every agent</h2>
+<p>Each project carries its own operating guide. PlaniFi has 27 numbered rules and 15 documents organized by topic. SallySells has a library of 117 sections covering security, sending, spending, and data.</p>
+<p>The important rules become tests. SallySells has 85 test files whose only purpose is to protect the architecture. They check that newsletters go out through one send path, that sealed data stays sealed, and that the list of tools open to the public is exactly the approved one. A new agent can join the project on any day and be held to the same standard.</p>
+<h2 id="an-error-is-not-an-answer">An error is not an answer</h2>
+<p>One rule I build by: “we couldn’t find out” must never be recorded as “no.” AI and data providers time out, hit limits, and return partial results. The code has to keep those apart from a real answer.</p>
+<p>In SallySells, a company lookup that fails raises an error. An empty list can mean only one thing:</p>
+<figure class="code"><figcaption>app/services/accounts/domain_resolver.rb</figcaption><pre tabindex="0"><code># An empty array from here means Apollo ANSWERED and knows no such company.
+# A failure raises LookupFailed instead of degrading to [] — the caller must
+# never be able to read "we never got an answer" as a real no-match.</code></pre></figure>
+<p>A bad key or a rate limit stops the batch and reports how much is left. A one-off error skips that record and counts it. Neither can write a final answer. PlaniFi follows the same rule when it syncs fund lineups: it returns the complete list or raises an error.</p>
+<h2 id="how-i-verify-the-work">How I verify the work</h2>
+<ol><li><strong>Run it against the real thing.</strong> Live checks sit beside the unit tests, because a mock accepts whatever you send it.</li><li><strong>Test the tests.</strong> I have bugs put in on purpose to confirm the tests catch them. On Corpus Reader, two rounds planted 198.</li><li><strong>Give the review to someone else.</strong> I have a different agent review a change from the one that wrote it, often with fewer permissions.</li><li><strong>Put each shared rule in one place.</strong> Every part of the system calls the same code, so there’s one version of the rule to review.</li><li><strong>Read production.</strong> SallySells has 39 read-only checks that compare what the system is doing with what it should be doing.</li></ol>
+<h2 id="letting-agents-find-the-work">Letting agents find the work</h2>
+<p>For <a href="retentionzen.html">RetentionZen</a> I built an agent that reviewed production once a day. It read errors and slow jobs, searched the code, checked its notes on past fixes, and opened GitHub issues. I chose which ones to pursue, handed them to a coding agent, and merged the fixes.</p>
+<h2 id="letting-customers-build">Letting customers build</h2>
+<p>I set up the Claude Code integration with GitHub so my client could improve <a href="planifi.html">PlaniFi</a> themselves. Their staff describe what they want in a GitHub issue, Claude Code opens a pull request, and a staff member merges it. Every change passes a security scan, a dependency audit, lint, and about 2,400 tests before it deploys.</p>
+<p>They’ve shipped eight so far. The people who know the work best can now improve the tool they use every day, and the checks I built let them do it with confidence.</p>
+</div>
+</div>
+<div class="nextcase"><a href="index.html#work">All projects</a><a class="pill dark" href="porchpod.html">Next: PorchPod <span aria-hidden="true">→</span></a></div>
+</article>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Get in touch<span>.</span></h2>
+<div class="contactlinks">
+<a id="email" href="mailto:patrick@sallysells.ai">patrick@sallysells.ai</a>
+<button id="copyEmail" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy"/></svg></button><span role="status" id="copyStatus"></span>
+<a href="https://www.linkedin.com/in/patrickscampbell/" target="_blank" rel="noopener">LinkedIn <svg><use href="#ne"/></svg></a>
+</div>
+<div class="bottom"><span>© 2026 Patrick Campbell</span><a href="#top">Back to top ↑</a></div>
+</div></footer>
+</body>
+</html>
