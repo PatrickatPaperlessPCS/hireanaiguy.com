@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patrick Campbell — Product Engineer &amp; Founder</title>
+<meta name="description" content="Patrick Campbell builds AI agents for business operations. Explore SallySells, agent evaluations, MCP integrations, real-time voice, and document retrieval.">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="pc.svg">
+<link rel="preload" href="mona.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v5h18v-5"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h8.5v8.5H2zm11.5 0H22v8.5h-8.5zM2 13.5h8.5V22H2zm11.5 0H22V22h-8.5z"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+<symbol id="plane" viewBox="0 0 40 40"><path stroke="none" fill="currentColor" d="M20 0c1.6 0 2.7 3.7 2.7 6v8.4L39 24v3.5l-16.3-5.1-.7 11.3 5.1 3.5V40L20 38l-7.1 2v-2.8l5.1-3.5-.7-11.3L1 27.5V24l16.3-9.6V6C17.3 3.7 18.4 0 20 0Z"/></symbol>
+<symbol id="pixels" viewBox="0 0 20 20"><path fill="currentColor" stroke="none" d="M8 0h4v4H8zM4 4h12v4H4zM0 8h20v4H0zm4 4h12v4H4zm4 4h4v4H8z"/><path stroke="none" fill="var(--paper)" d="M8 8h4v4H8z"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="wrap bar">
+<a class="brand" aria-label="Patrick Campbell home" href="#top"><img src="pc.svg" alt="" width="56" height="36"><i></i></a>
+<nav id="nav" aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+<a class="pill dark" href="#contact">Get in touch <svg><use href="#ne"/></svg></a>
+<button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button>
+</div>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="name">
+<div class="intro">
+<div class="eyebrow"><span class="pulse"></span>Product Engineer &amp; Founder</div>
+<h1 id="name">Patrick<br>Campbell<span>.</span></h1>
+<p>I build <strong>agentic AI systems</strong> for business operations. My sales agent, Sally, researches accounts, runs live demos, and closes deals.</p>
+<div class="actions"><a href="#work" class="pill blue">View my work <svg><use href="#down"/></svg></a>
+<a class="download" href="Patrick-Campbell-Resume.pdf" download><svg><use href="#download"/></svg>Download résumé</a></div>
+</div>
+<figure class="art">
+<div class="dots"></div>
+<svg class="flight" viewBox="0 0 600 600" aria-hidden="true">
+<g fill="none" stroke="currentColor">
+<path d="M42 60h16m-8-8v16m482-8h16m-8-8v16M42 542h16m-8-8v16m482-8h16m-8-8v16" stroke-width="1.25"/>
+<path d="M5 405C89 340 159 381 146 314C135 256 44 308 102 343C210 407 385 216 511 95" stroke-width="1.65" stroke-dasharray="6 6" class="trail"/>
+<circle cx="5" cy="405" r="4.5" stroke-width="1.7" fill="var(--paper)"/>
+</g>
+<use href="#plane" x="-20" y="-20" width="40" height="40" transform="translate(518,88) rotate(45)"/>
+</svg>
+<img src="patrick.webp" width="1254" height="1254" fetchpriority="high" alt="Halftone portrait of Patrick Campbell">
+<figcaption><span>BHM</span> 33.52° N &nbsp;86.80° W</figcaption>
+</figure>
+</section>
+<section class="wrap section work" id="work">
+<div class="sectionhead"><h2>Selected work<sup>06</sup></h2>
+<div class="switch" role="group" aria-label="Project layout">
+<button id="gridButton" aria-pressed="true" aria-label="Grid view" title="Grid view"><svg><use href="#grid"/></svg></button>
+<button id="listButton" aria-pressed="false" aria-label="List view" title="List view"><svg><use href="#list"/></svg></button>
+</div></div>
+<div class="projects" id="projects"></div>
+</section>
+<section class="lab" id="evaluations">
+<div class="wrap split">
+<div class="lead"><div class="eyebrow"><svg><use href="#pixels"/></svg>Agent evaluations</div>
+<h2>When should Sally stay silent?</h2>
+<p>A good reply can still be the wrong action. I built a test harness that checks which tools Sally calls, what she sends, and what changes in the database.</p>
+<p>I wrote 24 scenarios, from opt-outs to prompt injection. I replay recorded responses in CI and use a separate LLM judge on live runs to score honesty, tone, and objection handling.</p>
+<p class="try">Try a sample. Inject a failure to see what the test catches.</p>
+</div>
+<div class="demo">
+<div class="demoheader"><span class="mono">Sample scenarios</span><span class="mono count"></span></div>
+<div id="choices" role="group" aria-label="Sample evaluation"></div>
+<div id="example" aria-live="polite"></div>
+<div class="grade"><div class="demoheader"><span class="mono">Simulated run</span><button type="button" id="fault" role="switch" aria-checked="false">Inject a failure <span></span></button></div>
+<output id="result" aria-live="polite"></output></div>
+</div>
+</div>
+</section>
+<section class="wrap section split resume" id="experience">
+<div class="lead"><h2>Experience</h2><a class="download" href="Patrick-Campbell-Resume.pdf" download><svg><use href="#download"/></svg>Download résumé</a></div>
+<div class="timeline">
+<details open><summary><span>SallySells<small>Founder &amp; Product Engineer</small></span><time>2025 – Present</time></summary>
+<p>I started with a tool for finding leads and built it into a sales agent that can carry a conversation from email to a phone call to a live demo. I own the Rails application, MCP server, agent tools, evaluation harness, and integrations with Microsoft 365, Stripe, and QuickBooks.</p></details>
+<details><summary><span>Unstaffed.ai &amp; ProductExperts.ai<small>CEO</small></span><time>From 2024</time></summary>
+<p>I built and deployed software that let a mattress retailer operate a showroom without on-site staff. At ProductExperts.ai, I worked on AI models that answer shoppers’ questions at the point of purchase.</p></details>
+<details><summary><span>OpenVia<small>CEO</small></span><time>2020 – 2024</time></summary>
+<p>I led a venture-backed company building software for physical access to buildings. In 2020, I joined the BSH Future Home accelerator with Techstars in Munich.</p></details>
+<details><summary><span>Techstars<small>Mentor</small></span><time>From 2020</time></summary>
+<p>I mentored founders in the Alabama EnergyTech and Fort Worth Physical Health accelerators.</p></details>
+<details><summary><span>DaVita Kidney Care<small>Director of Operations</small></span><time>2017 – 2019</time></summary>
+<p>I led a business unit of about 125 people with a mid-eight-figure annual run rate in Denver.</p></details>
+<details><summary><span>Air Methods<small>Regional Manager</small></span><time>2014 – 2017</time></summary>
+<p>I managed operations across multiple air medical sites, led about 75 people, and managed relationships with more than 500 public and private organizations.</p></details>
+<details><summary><span>eSignHealth<small>Founder, CEO &amp; Lead Developer</small></span><time>2013 – 2016</time></summary>
+<p>I built Paperless PCS to digitize healthcare documentation outside the electronic medical record. I exited the company in 2016.</p></details>
+</div>
+</section>
+<section class="wrap section split about" id="about">
+<div class="lead"><h2>About me</h2><div class="eyebrow"><svg><use href="#plane"/></svg>Birmingham, AL</div></div>
+<div><p>I’ve been on both sides of the software I build. I’ve led teams of over 100 people, managed a $35M P&amp;L, and written software that’s handled more than 10 million transactions.</p>
+<p>That experience shapes the questions I ask about an agent. Who can change its instructions? What did it know when it acted? How does someone take over?</p>
+<p>I use coding agents in my own work, too. I built a utility that scans for errors overnight and opens GitHub issues. I choose which ones to give Claude Code, then review and test the changes before merging.</p>
+<p>I’m also a private pilot. Before I built AI systems, I managed air medical operations at Air Methods.</p>
+<div class="certs"><div><b>Auburn University</b>BA and MBA, Organizational Leadership</div><div><b>FAA Private Pilot</b>Airplane, single-engine land</div></div>
+</div>
+</section>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Get in touch<span>.</span></h2>
+<div class="contactlinks">
+<a id="email" href="mailto:patrick@sallysells.ai">patrick@sallysells.ai</a>
+<button id="copyEmail" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy"/></svg></button><span role="status" id="copyStatus"></span>
+<a href="https://www.linkedin.com/in/patrickscampbell/" target="_blank" rel="noopener">LinkedIn <svg><use href="#ne"/></svg></a>
+</div>
+<div class="bottom"><span>© 2026 Patrick Campbell</span><a href="#top">Back to top ↑</a></div>
+</div></footer>
+<dialog aria-labelledby="caseTitle"><div class="dialogbar"><span class="mono" id="caseNum"></span><button id="close" aria-label="Close case study"><svg viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4"/></svg></button></div><article></article></dialog>
+</body>
+</html>
