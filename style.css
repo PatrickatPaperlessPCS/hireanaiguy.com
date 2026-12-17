@@ -166,3 +166,30 @@ dialog[open]{animation:appear .24s ease-out}
 @keyframes appear{from{opacity:.3;transform:translateY(10px)}}
 }
 @media(max-width:390px){.demo{padding:17px}#fault{font-size:12px}#choices{gap:5px}#choices button{font-size:12px;padding:9px}}
+.tools-title{font-size:clamp(27px,3vw,41px);font-weight:590;letter-spacing:-.045em;margin:72px 0 28px}
+.see-case{display:block;color:var(--blue);font-size:15px;font-weight:560;margin:-7px 0 24px}
+.see-case:hover{text-decoration:underline;text-underline-offset:4px}
+#caseTitle{overflow-wrap:anywhere;font-size:clamp(28px,7.9vw,54px)}
+#projects:not(.list) .summary{display:flex;flex-direction:column;flex:1}
+#projects:not(.list) .description{flex:1}
+#tools .description{max-width:45em}
+#tools .visual{width:16%}
+article .visual{aspect-ratio:1.98}
+@media(max-width:690px){.tools-title{margin:48px 0 18px}.list .title{font-size:clamp(17px,5vw,22px)}#tools .visual{width:21%}.caseActions .pill{font-size:13px}.skillline{font-size:11px}}
+.highlights{display:grid;gap:0;margin:18px 0 3px;font-size:15px;line-height:1.49;color:#4c5059;letter-spacing:-.014em}
+.highlights>span{border-top:1px solid var(--line);padding:11px 0;display:grid;grid-template-columns:29% 1fr;gap:10px}
+.highlights strong{font-size:14px;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.read{font-size:15px;margin-top:11px;font-weight:600;color:var(--blue);letter-spacing:-.02em}
+.list .highlights,.list .read,#projects:not(.list) .skillline{display:none}
+#projects:not(.list) .description{flex:0 1 auto}
+#projects:not(.list) .highlights{flex:1;align-content:start}
+#projects:not(.list) .read{margin-top:auto;padding-top:10px}
+#projects{row-gap:60px}
+#projects.list{row-gap:0}
+.contents{border-block:1px solid var(--line);margin-bottom:24px}
+.contents summary{font-size:16px;letter-spacing:-.01em;justify-content:space-between;color:var(--blue);padding:14px 0;display:flex}
+.contents button{display:block;text-align:left;color:var(--muted);padding:9px 0;font-size:15px}
+.contents button:last-child{margin-bottom:14px}
+.contents button:hover{color:var(--blue)}
+@media(max-width:1000px){.highlights>span{display:block}.highlights strong{display:block;margin-bottom:3px}}
+@media(max-width:690px){#projects{row-gap:42px}.highlights{font-size:14px;margin-top:15px}.highlights strong{display:inline;margin-right:8px}.read{font-size:14px}.visual .mono{font-size:9px;top:12px;left:12px}.project:hover .cover{transform:none}}
